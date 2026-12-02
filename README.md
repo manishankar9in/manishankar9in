@@ -1,66 +1,95 @@
-<h1 align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Manishankar+!;" />
-</h1>
-
-<h3 align="center" style="color:red;">A FULL-STACK-WEB DEVELOPER </h3>
-
-
-<br/>
-
-<div align="left">
-    
- 👋 Hii....I am Manishankar
-  
- 🔭 I’m intresed in:<br>  
-
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🎯 **Frontend Development** – Building interactive and responsive user interfaces with **HTML5, CSS3, and JavaScript**.<br>  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🎯 **Backend Development** – Writing clean and efficient server-side code using **Python**.<br>  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🎯 **Database Management** – Designing and optimizing relational databases with **SQL**.<br>  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🎯 **Full Stack Projects** – Integrating frontend and backend into seamless, scalable applications.<br>  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🎯 **Web Security & Scalability** – Ensuring applications are safe, maintainable, and performance-driven.<br>  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- 🎯 **Continuous Learning** – Exploring frameworks like **Django, and Flask** to stay updated with industry trends.<br>  
-
- 
- 🌱 I’m currently learning **HTML5, CSS3, SQL, Python, Javascript**
-
- 💞 I'm looking to collaborate on.......developer roles.
- 
- 🛠️ Skills and Technologies:<br>
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -**FULL-STACK-WEBDEVELOPMENT:** HTML5, CSS3, SQL, Python, Javascript <br>
-     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -**Styling Libraries:** CSS, Styled Components<br>
-
- 💬 Ask me about **HTML5, CSS3, SQL, PYTHON, Javascript....🧐[Here](https://github.com/manishankar9in)**
-
- 🚀 Projects: **Fake news detector, Checking URL Vulnerabilty**<br>
-  
- 👇 Check out more of my work in the pinned repositories below👇<br>
- 🔗 **GitHub Link:** https://github.com/manishankar9in
- </div>
- 
-<div align="center"> 
-  <a href="mailto:manishankar9in@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/mani-shankar-yellumgudla-a773622a5" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://github.com/manishankar9in" target="_blank">
-     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1Loj2RJP3vSiDvzSssQA7bb95bzqE2AeIeg&s" width="100px"; height="30px" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
-  </a>
-</div>
-
- <hr/>
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,mysql,python,vscode,github"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3500&pause=1000&center=true&vCenter=true&width=600&height=60&lines=Hi,+I'm+Manishankar+%F0%9F%91%8B;Full-Stack+Web+Developer;I+build+web+apps+that+solve+real+problems" alt="Typing intro" />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mani-shankar-yellumgudla-a773622a5)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manishankar9in@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manishankar9in)
+
 </div>
 
-<br/>
-<hr/>
+---
+
+## 👨‍💻 About Me
+
+I'm **Manishankar Yellumgudla**, a full-stack web developer who enjoys turning real-world problems into working applications. I build interfaces with **HTML, CSS, JavaScript and TypeScript**, back them with **Python** and **SQL**, and care about clean, maintainable code.
+
+I'm currently looking for **developer roles** where I can keep building, learning and shipping.
+
+<!-- Optional: add a line like "📍 Based in <City>, India | Open to relocate" -->
+
+---
+
+## 🛠️ What I Build
+
+- 🌐 **Responsive web applications** with clean, user-friendly interfaces
+- 🔌 **Backend logic and data-driven features** using Python and SQL
+- 🤖 **AI-assisted tools** such as travel planning and document analysis
+- 🏛️ **Civic and public-service portals** for complaints and claims
+- 🔐 **Security-focused utilities** such as fake news and URL checking
+
+---
+
+## 🧰 Tech Stack
+
+**Languages**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+<!-- Add only what you have really used, for example:
+**Frameworks / Cloud:** React, Node.js, Express, MongoDB Atlas, Vercel, Render, Firebase, AWS
+-->
+
+**Currently exploring:** Django and Flask
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Tech |
+|---|---|---|
+| [**AI-Travel-Planner**](https://github.com/manishankar9in/AI-Travel-Planner) | AI-powered trip planning application | TypeScript |
+| [**DocuForensics-AI**](https://github.com/manishankar9in/DocuForensics-AI) | AI-based document analysis and verification | TypeScript |
+| [**FakeNews-URL-Checker**](https://github.com/manishankar9in/FakeNews-URL-Checker) | Checks news and URLs for misinformation and vulnerabilities | Python |
+| [**Smart-Public-Complaint-Management-System**](https://github.com/manishankar9in/Smart-Public-Complaint-Management-System) | Lets citizens file and track public complaints | JavaScript |
+| [**Government-Accident-Compensation-Claim-Portal**](https://github.com/manishankar9in/Government-Accident-Compensation-Claim-Portal) | Portal for submitting and managing accident compensation claims | Web |
+
+<!-- When you deploy a project, add a Live Demo link in its row, e.g. ([Live Demo](https://your-app.vercel.app)) -->
+
+---
+
+## 📊 GitHub Stats
 
 <div align="center">
- <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=👋+Shoot+Me+a+Message+📩;" />
+
+![Manishankar's GitHub stats](https://github-readme-stats.vercel.app/api?username=manishankar9in&show_icons=true&theme=default&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=manishankar9in&layout=compact&hide_border=true)
+
 </div>
 
-<br/>
+---
+
+## 📫 Let's Connect
+
+I'm open to **full-stack and web developer opportunities**. The best ways to reach me:
+
+- 📧 **Email:** [manishankar9in@gmail.com](mailto:manishankar9in@gmail.com)
+- 💼 **LinkedIn:** [Mani Shankar Yellumgudla](https://www.linkedin.com/in/mani-shankar-yellumgudla-a773622a5)
+- 🐙 **GitHub:** [@manishankar9in](https://github.com/manishankar9in)
+
+<div align="center">
+
+⭐ *If you like any of my projects, feel free to star the repo!* ⭐
+
+</div>
